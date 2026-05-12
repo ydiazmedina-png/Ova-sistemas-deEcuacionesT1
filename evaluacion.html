@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evaluación | OVA</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="logo-box">
+        <img src="img/logo.webp" alt="Logo CINTIA" class="logo">
+      </div>
+
+      <nav class="menu">
+        <a class="menu-btn" href="introduccion.html">🚀 Introducción</a>
+        <a class="menu-btn" href="objetivos.html">🎯 Objetivos</a>
+        <a class="menu-btn" href="contenido.html">📚 Contenido</a>
+        <a class="menu-btn" href="actividades.html">✍️ Actividades</a>
+        <a class="menu-btn active" href="evaluacion.html">✔️ Evaluación</a>
+        <a class="menu-btn" href="recursos.html">📖 Recursos</a>
+        <a class="menu-btn" href="bibliografia.html">📚 Bibliografía</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <section class="page-section">
+        <div class="page-card">
+          <div class="quiz-box">
+            <div class="quiz-header">
+              <h1>Evaluación</h1>
+              <p>
+                Responde las siguientes preguntas y comprueba qué tanto has aprendido
+                sobre los sistemas de ecuaciones lineales.
+              </p>
+            </div>
+
+            <div id="quiz-container">
+
+              <div class="quiz-question" data-correct="B">
+                <h3>1. ¿Qué es un sistema de ecuaciones lineales?</h3>
+                <div class="quiz-options">
+                  <button class="quiz-option" data-option="A">A. Una sola ecuación con una incógnita</button>
+                  <button class="quiz-option" data-option="B">B. Un conjunto de ecuaciones con las mismas variables que deben cumplirse al mismo tiempo</button>
+                  <button class="quiz-option" data-option="C">C. Una operación entre matrices</button>
+                  <button class="quiz-option" data-option="D">D. Una gráfica con varias rectas</button>
+                </div>
+                <div class="quiz-feedback"></div>
+                <div class="feedback-correct" style="display:none;">
+                  Muy bien. Un sistema de ecuaciones lineales está formado por varias ecuaciones con las mismas variables, y la solución debe satisfacerlas simultáneamente.
+                </div>
+                <div class="feedback-incorrect" style="display:none;">
+                  Recuerda que un sistema no es una sola ecuación aislada, sino varias ecuaciones relacionadas entre sí.
+                </div>
+              </div>
+
+              <div class="quiz-question" data-correct="B">
+                <h3>2. Resolver un sistema de ecuaciones lineales consiste en:</h3>
+                <div class="quiz-options">
+                  <button class="quiz-option" data-option="A">A. Encontrar cualquier valor para las variables</button>
+                  <button class="quiz-option" data-option="B">B. Hallar los valores que cumplen todas las ecuaciones del sistema</button>
+                  <button class="quiz-option" data-option="C">C. Dibujar una recta en el plano</button>
+                  <button class="quiz-option" data-option="D">D. Sumar los coeficientes de cada ecuación</button>
+                </div>
+                <div class="quiz-feedback"></div>
+                <div class="feedback-correct" style="display:none;">
+                  Correcto. Resolver un sistema significa encontrar los valores de las incógnitas que hacen verdaderas todas las ecuaciones.
+                </div>
+                <div class="feedback-incorrect" style="display:none;">
+                  No basta con cumplir una sola ecuación; la solución debe funcionar en todas.
+                </div>
+              </div>
+
+              <div class="quiz-question" data-correct="C">
+                <h3>3. Si dos rectas se cortan en un único punto, el sistema tiene:</h3>
+                <div class="quiz-options">
+                  <button class="quiz-option" data-option="A">A. Ninguna solución</button>
+                  <button class="quiz-option" data-option="B">B. Infinitas soluciones</button>
+                  <button class="quiz-option" data-option="C">C. Una única solución</button>
+                  <button class="quiz-option" data-option="D">D. Dos soluciones</button>
+                </div>
+                <div class="quiz-feedback"></div>
+                <div class="feedback-correct" style="display:none;">
+                  Exacto. Cuando dos rectas se intersectan en un solo punto, ese punto representa la única solución del sistema.
+                </div>
+                <div class="feedback-incorrect" style="display:none;">
+                  Piensa en la representación gráfica: una sola intersección significa una sola solución.
+                </div>
+              </div>
+
+              <div class="quiz-question" data-correct="C">
+                <h3>4. Si dos rectas son paralelas y diferentes, entonces el sistema:</h3>
+                <div class="quiz-options">
+                  <button class="quiz-option" data-option="A">A. Tiene infinitas soluciones</button>
+                  <button class="quiz-option" data-option="B">B. Tiene una solución</button>
+                  <button class="quiz-option" data-option="C">C. No tiene solución</button>
+                  <button class="quiz-option" data-option="D">D. Tiene tres soluciones</button>
+                </div>
+                <div class="quiz-feedback"></div>
+                <div class="feedback-correct" style="display:none;">
+                  Muy bien. Las rectas paralelas no se cruzan, por eso el sistema no tiene solución.
+                </div>
+                <div class="feedback-incorrect" style="display:none;">
+                  Si las rectas nunca se encuentran, no existe un punto que cumpla ambas ecuaciones.
+                </div>
+              </div>
+
+              <div class="quiz-question" data-correct="B">
+                <h3>5. En la forma matricial AX = B, la matriz A representa:</h3>
+                <div class="quiz-options">
+                  <button class="quiz-option" data-option="A">A. Las incógnitas</button>
+                  <button class="quiz-option" data-option="B">B. Los coeficientes del sistema</button>
+                  <button class="quiz-option" data-option="C">C. Los resultados finales</button>
+                  <button class="quiz-option" data-option="D">D. Las soluciones gráficas</button>
+                </div>
+                <div class="quiz-feedback"></div>
+                <div class="feedback-correct" style="display:none;">
+                  Correcto. En la expresión AX = B, la matriz A contiene los coeficientes del sistema.
+                </div>
+                <div class="feedback-incorrect" style="display:none;">
+                  Recuerda: A son los coeficientes, X las variables y B los términos independientes.
+                </div>
+              </div>
+
+            </div>
+
+            <div class="quiz-actions">
+              <button id="finish-quiz-btn">Ver resultado final</button>
+              <button id="reset-quiz-btn">Reiniciar evaluación</button>
+            </div>
+
+            <div id="quiz-result" class="quiz-result"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

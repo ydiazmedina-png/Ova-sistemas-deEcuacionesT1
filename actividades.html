@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actividades | OVA</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="logo-box">
+        <img src="img/logo.webp" alt="Logo CINTIA" class="logo">
+      </div>
+
+      <nav class="menu">
+        <a class="menu-btn" href="introduccion.html">🚀 Introducción</a>
+        <a class="menu-btn" href="objetivos.html">🎯 Objetivos</a>
+        <a class="menu-btn" href="contenido.html">📚 Contenido</a>
+        <a class="menu-btn active" href="actividades.html">✍️ Actividades</a>
+        <a class="menu-btn" href="evaluacion.html">✔️ Evaluación</a>
+        <a class="menu-btn" href="recursos.html">📖 Recursos</a>
+        <a class="menu-btn" href="bibliografia.html">📚 Bibliografía</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <section class="page-section">
+        <div class="page-card">
+          <h1>Actividades de aprendizaje</h1>
+
+          <p>
+            Desarrolla las siguientes actividades interactivas para reforzar tus conocimientos
+            sobre sistemas de ecuaciones lineales.
+          </p>
+
+          <div class="activities-box">
+
+            <!-- ACTIVIDAD 1 -->
+            <div class="activity-card">
+              <h3>Actividad 1. Arrastra y clasifica</h3>
+
+              <div class="math-system">
+                x + y = 6 <br>
+                2x + y = 8
+              </div>
+
+              <p>
+                Arrastra cada elemento del sistema hacia la categoría correcta.
+              </p>
+
+              <div class="drag-items" id="drag-items-container">
+                <div class="drag-item" draggable="true" data-type="variable">x</div>
+                <div class="drag-item" draggable="true" data-type="variable">y</div>
+                <div class="drag-item" draggable="true" data-type="coeficiente">2</div>
+                <div class="drag-item" draggable="true" data-type="coeficiente">1</div>
+                <div class="drag-item" draggable="true" data-type="independiente">6</div>
+                <div class="drag-item" draggable="true" data-type="independiente">8</div>
+              </div>
+
+              <div class="drop-zones">
+                <div class="drop-zone" data-accept="variable">
+                  <h4>Variables</h4>
+                </div>
+
+                <div class="drop-zone" data-accept="coeficiente">
+                  <h4>Coeficientes</h4>
+                </div>
+
+                <div class="drop-zone" data-accept="independiente">
+                  <h4>Términos independientes</h4>
+                </div>
+              </div>
+
+              <div class="activity-buttons">
+                <button id="check-drag-btn">Verificar actividad</button>
+                <button id="reset-drag-btn" class="secondary-btn">Reiniciar</button>
+              </div>
+
+              <div id="drag-feedback" class="activity-feedback"></div>
+            </div>
+
+            <!-- ACTIVIDAD 2 -->
+            <div class="activity-card">
+              <h3>Actividad 2. Completa el procedimiento</h3>
+
+              <div class="math-system">
+                x + y = 6 <br>
+                2x + y = 8
+              </div>
+
+              <p>
+                Completa los pasos para resolver correctamente el sistema.
+              </p>
+
+              <div class="fill-activity">
+                <div class="fill-step">
+                  <span>Paso 1: Despejamos una variable de la primera ecuación:</span>
+                  <div class="fill-answer-line">
+                    <strong>y =</strong>
+                    <input id="fill1" type="text" placeholder="Escribe la expresión">
+                  </div>
+                </div>
+
+                <div class="fill-step">
+                  <span>Paso 2: Sustituimos en la segunda ecuación:</span>
+                  <div class="fill-answer-line">
+                    <strong>2x + (</strong>
+                    <input id="fill2" type="text" placeholder="Escribe la expresión">
+                    <strong>) = 8</strong>
+                  </div>
+                </div>
+
+                <div class="fill-step">
+                  <span>Paso 3: Resolvemos el valor de x:</span>
+                  <div class="fill-answer-line">
+                    <strong>x =</strong>
+                    <input id="fill3" type="number" placeholder="Valor de x">
+                  </div>
+                </div>
+
+                <div class="fill-step">
+                  <span>Paso 4: Hallamos el valor de y:</span>
+                  <div class="fill-answer-line">
+                    <strong>y =</strong>
+                    <input id="fill4" type="number" placeholder="Valor de y">
+                  </div>
+                </div>
+              </div>
+
+              <div class="activity-buttons">
+                <button id="check-fill-btn">Verificar procedimiento</button>
+                <button id="reset-fill-btn" class="secondary-btn">Reiniciar</button>
+              </div>
+
+              <div id="fill-feedback" class="activity-feedback"></div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
